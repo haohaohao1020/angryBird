@@ -16,7 +16,7 @@ class GameConfig:
     SLINGSHOT_ANCHOR_Y = 450
     
     CAMERA_MIN_X = -200
-    CAMERA_MAX_X = 800
+    CAMERA_MAX_X = 1200
     
     BIRD_TYPES_PER_LEVEL = ['red', 'blue', 'yellow', 'black']
     
